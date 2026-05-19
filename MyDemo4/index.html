@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .form input {
+        display: block;
+        width: 50%;
+        margin-bottom: 10px;
+      }
+      .w {
+        color: greenyellow;
+      }
+      .e {
+        color: rgb(47, 255, 95);
+      }
+      .l {
+        color: rgb(47, 151, 255);
+      }
+      .c {
+        color: rgb(161, 47, 255);
+      }
+      .o {
+        color: rgb(255, 47, 227);
+      }
+      .m {
+        color: rgb(47, 238, 255);
+      }
+      .e {
+        color: rgb(255, 47, 82);
+      }
+
+      .feed {
+        border: 1px solid;
+        padding: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <form class="form" action="">
+        <input type="text" name="name" placeholder="name" required />
+        <input type="number" name="Age" min="18" max="60" placeholder="Age" />
+        <input type="date" name="data" placeholder="name" />
+        <textarea
+          name="message"
+          cols="50"
+          placeholder="message\Spetial requirenments"
+        ></textarea>
+        <input type="submit" value="SEND MESSAGE" />
+      </form>
+
+      <section>
+        <h1 id="wel">
+          <span><a href="https://www.facebook.com" class="w">W</a></span
+          ><span><a class="e" href="https://www.youtube.com/">e</a></span
+          ><span><a href="https://www.linkedin.com/feed/" class="l">l</a></span
+          ><span><a href="https://fonts.google.com/" class="c">c</a></span
+          ><span><a href="" class="o">o</a></span
+          ><span><a href="" class="m">m</a></span
+          ><span><a href="" class="e">e</a></span> to my website
+        </h1>
+        <label for="">Small:</label>
+        <input
+          type="range"
+          name="range"
+          min="20"
+          max="80"
+          value="0"
+          oninput="wel.style.fontSize = this.value + 'px'"
+        />
+        <label for="">large:</label>
+      </section>
+      <br />
+      <br />
+
+      <section>
+        <div class="feed">
+          <details>
+            <summary>
+              <img src="images/4086679.png" width="20" height="20" alt="" />
+              <span>Ahmed Elsayed</span>
+            </summary>
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae
+            facilis eius unde numquam velit, minima fugiat possimus ex soluta
+            perspiciatis amet enim quod saepe laboriosam deserunt doloremque
+            ullam incidunt excepturi.
+          </details>
+        </div>
+        <div class="feed">
+          <details>
+            <summary>
+              <img src="images/images.png" width="20" height="20" alt="" />
+              <span>mohamed osama</span>
+            </summary>
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae
+            facilis eius unde numquam velit, minima fugiat possimus ex soluta
+            perspiciatis amet enim quod saepe laboriosam deserunt doloremque
+            ullam incidunt excepturi.
+          </details>
+        </div>
+        <div class="feed">
+          <details>
+            <summary>
+              <img src="images/4086679.png" width="20" height="20" alt="" />
+              <span>ahmed ali</span>
+            </summary>
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae
+            facilis eius unde numquam velit, minima fugiat possimus ex soluta
+            perspiciatis amet enim quod saepe laboriosam deserunt doloremque
+            ullam incidunt excepturi.
+          </details>
+        </div>
+      </section>
+      <br />
+
+      <section>
+        <dialog id="dia">
+          <h2>Model Header</h2>
+          <img src="images/i.png" width="30" height="30" alt="" />
+          <p>
+            for more information visit <a href="https://www.google.com"></a>
+          </p>
+        </dialog>
+
+        <button onclick="dia.showModal()">Help</button>
+      </section>
+
+      <br />
+
+      <section>
+        <video
+          src="Lionel_Messi_100_Magical_Dribbles(360P).mp4"
+          controls
+          autoplay
+          loop
+          poster="images/messi.jpg"
+        ></video>
+      </section>
+    </main>
+  </body>
+</html>

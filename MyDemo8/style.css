@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.nav {
+    color: #fff !important;
+    background-color: #4d636f !important;
+}
+
+.spa span{
+color: #fff !important;
+    background-color: #303e45 ;
+    padding: 3px;
+    text-align: center;
+   font-size: 13px;
+}
+

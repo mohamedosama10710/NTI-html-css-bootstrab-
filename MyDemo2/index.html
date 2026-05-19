@@ -1,0 +1,64 @@
+<html>
+  <head> </head>
+
+  <body>
+    <center>
+      <fieldset>
+        <legend>Thank you for your submission!</legend>
+        <form action="./Thankyou.html" method="get">
+          <input type="hidden" name="hidden" value="1" />
+          <label for="first name">First name:</label>
+          <input id="first name" type="text" name="first Name" required />
+          <br />
+
+          <label for="last name">Last name:</label>
+          <input id="last name" type="text" name="Last name" required />
+          <br />
+
+          <label for="email">Email:</label>
+          <input id="email" type="email" name="Email" required />
+          <br />
+
+          <label for="password">Password:</label>
+          <input id="password" type="password" name="password" required />
+          <br />
+
+          <label for="repeat">Repeat password:</label>
+          <input id="repeat" type="password" name="Repeat password" required />
+          <br />
+
+          <input type="file" name="file" required />
+          <br />
+
+          <label for="">Gender:</label>
+          <label for="">male</label>
+          <input type="radio" name="gender" value="male" />
+          <label for="">female</label>
+          <input type="radio" name="gender" value="female" />
+          <br />
+          
+          <label for="university">University:</label>
+          <select name="university">
+            <option value="banha">banha</option>
+            <option value="helwan">helwan</option>
+            <option value="cairo">cairo</option>
+          </select>
+          <br />
+          <label for="">hobbies:</label>
+          <br>
+          <label for="programming">programming</label>
+          <input id="programming" type="checkbox" name="programming" />
+          <label for="reading">reading</label>
+          <input id="reading" type="checkbox" name="reading" />
+          <label for="swimming">swimming</label>
+          <input id="swimming" type="checkbox" name="swimming" />
+          <br />
+          <textarea name="about you" rows="10" cols="10"></textarea>
+          <br />
+          <input type="reset" value="Reset" />
+          <input type="submit" value="Submit" />
+        </form>
+      </fieldset>
+    </center>
+  </body>
+</html>

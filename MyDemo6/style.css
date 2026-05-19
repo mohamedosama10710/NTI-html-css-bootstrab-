@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.sec1{
+    background-color: black;
+    display: inline-block;
+}
+.sec1 ul{
+    list-style-type: none
+}
+.sec1 li{
+    display:inline-block ;
+    color: white;
+    padding: 20px;
+}
+.home{
+    background-color: green;
+}
+.sec1 li:hover{
+ background-color: green;
+}
+
+.sec2{
+    background-color: gray;
+    border-radius: 25px;
+    display: inline-block;
+    margin-top:10px ;
+    margin-left: 50px;
+    
+    
+}
+.sec2 img{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    
+}
+#row{
+    position:relative;
+    display: inline-block;
+    top: -20px;
+  transition: transform 0.4s ease;
+  padding: 5px 10px;
+
+}
+
+.sec2 i{
+    position:relative;
+    top: -18px;
+    margin-inline:2px
+}
+
+.sec3 span{
+    padding: 5px;
+    border: 1px solid;
+    font-weight: 900;
+}
+#fan{
+    animation-name: fan ;
+
+}
+
+@keyframes fan {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+
+    
+}
+.sec4 {
+    margin-top: 100px;
+    
+}
+
+.sec4 img {
+    width: 300px; 
+    animation: heart 0.8s linear infinite;
+}
+
+@keyframes heart {
+    0% {
+        transform: scale(1);
+    }
+    
+    100% {
+        transform: scale(1.3);
+    }
+}
+
+.sec6 {
+  margin-top: 50px;
+  text-align: center;
+}
+
+#board {
+  background: #1fd1ff;
+  border: 3px solid black;
+  cursor: crosshair;
+}
+
+.faces img {
+  width: 80px;
+  height: 80px;
+  margin: 10px;
+  cursor: grab;
+}
+
+#counter {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
